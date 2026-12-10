@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/dkshah25/dkshah25/main/assets/banner.svg" width="100%" alt="Dharmit Shah - animated banner" />
+<img src="assets/banner.svg" width="100%" alt="Dharmit Shah - animated banner" />
 
 <a href="https://dharmit.in">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=AI+Engineer+%7C+Software+Engineer+%7C+AI+Researcher;MCP+Security+%7C+LLM+Safety+%7C+Multi-Agent+Systems;ScholarMind+%7C+MarketMind+%7C+MCP+Sentinel+%7C+OddRun;Open-source+tools+for+auditing+research+and+AI+agents;Turning+ambitious+ideas+into+working+systems" alt="Typing SVG" />
@@ -39,7 +39,7 @@
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/dkshah25/dkshah25/main/assets/terminal.svg" width="780" alt="Animated terminal introduction" />
+<img src="assets/terminal.svg" width="780" alt="Animated terminal introduction" />
 
 </div>
 
@@ -300,12 +300,12 @@ Touchless calculator using OpenCV and MediaPipe: edge-triggered pinch to press, 
 
 <div align="center">
 
-<a href="https://github.com/dkshah25/mcp-sentinel"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=dkshah25&repo=mcp-sentinel&theme=transparent&hide_border=true&title_color=0EA5E9&icon_color=38BDF8" /></a>
-<a href="https://github.com/dkshah25/research-audit-toolkit"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=dkshah25&repo=research-audit-toolkit&theme=transparent&hide_border=true&title_color=0EA5E9&icon_color=38BDF8" /></a>
-<a href="https://github.com/dkshah25/ScholarMind"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=dkshah25&repo=ScholarMind&theme=transparent&hide_border=true&title_color=0EA5E9&icon_color=38BDF8" /></a>
-<a href="https://github.com/dkshah25/MarketMind"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=dkshah25&repo=MarketMind&theme=transparent&hide_border=true&title_color=0EA5E9&icon_color=38BDF8" /></a>
-<a href="https://github.com/dkshah25/oddrun"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=dkshah25&repo=oddrun&theme=transparent&hide_border=true&title_color=0EA5E9&icon_color=38BDF8" /></a>
-<a href="https://github.com/dkshah25/resume_rag"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=dkshah25&repo=resume_rag&theme=transparent&hide_border=true&title_color=0EA5E9&icon_color=38BDF8" /></a>
+<a href="https://github.com/dkshah25/mcp-sentinel"><img width="49%" src="assets/generated/pin-mcp-sentinel.svg" alt="mcp-sentinel" /></a>
+<a href="https://github.com/dkshah25/research-audit-toolkit"><img width="49%" src="assets/generated/pin-research-audit-toolkit.svg" alt="research-audit-toolkit" /></a>
+<a href="https://github.com/dkshah25/ScholarMind"><img width="49%" src="assets/generated/pin-ScholarMind.svg" alt="ScholarMind" /></a>
+<a href="https://github.com/dkshah25/MarketMind"><img width="49%" src="assets/generated/pin-MarketMind.svg" alt="MarketMind" /></a>
+<a href="https://github.com/dkshah25/oddrun"><img width="49%" src="assets/generated/pin-oddrun.svg" alt="oddrun" /></a>
+<a href="https://github.com/dkshah25/resume_rag"><img width="49%" src="assets/generated/pin-resume_rag.svg" alt="resume_rag" /></a>
 
 </div>
 
@@ -529,30 +529,16 @@ Completed five tasks (see the PRODIGY_GA repositories): GPT-2 fine-tuning, Stabl
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dkshah25&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&rank_icon=github&title_color=0EA5E9&icon_color=38BDF8" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dkshah25&layout=compact&theme=transparent&hide_border=true&langs_count=8&title_color=0EA5E9" />
+<img width="49%" src="assets/generated/stats.svg" alt="GitHub stats" />
+<img width="49%" src="assets/generated/languages.svg" alt="Most used languages" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=dkshah25&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=38BDF8" />
+<img width="49%" src="assets/generated/streak.svg" alt="Contribution streak" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=dkshah25&theme=github-compact&hide_border=true&area=true&color=38BDF8&line=0EA5E9&point=FFFFFF" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dkshah25&theme=github_dark" />
-
-<br/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dkshah25&theme=github_dark" />
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dkshah25&theme=github_dark" />
-
-<br/><br/>
-
-**Trophies**<br/>
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=dkshah25&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=12" />
+<img width="98%" src="assets/generated/activity.svg" alt="Contribution activity" />
 
 <br/><br/>
 
@@ -565,7 +551,7 @@ Completed five tasks (see the PRODIGY_GA repositories): GPT-2 fine-tuning, Stabl
 
 </div>
 
-<sub>Stats come from third-party services and can be cached or rate-limited. They are decorative indicators, not verified metrics.</sub>
+<sub>These cards are generated inside this repository by a GitHub Action every 6 hours, using the GitHub API. No third-party stats server is involved.</sub>
 
 ---
 
@@ -658,7 +644,7 @@ Have a research idea, an engineering challenge, an open-source opportunity, or a
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:0B1220,100:020205&height=140&section=footer" width="100%" />
+<img src="assets/footer.svg" width="100%" />
 
 </div>
 
