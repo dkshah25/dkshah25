@@ -17,8 +17,6 @@
 <a href="https://dharmit.in"><img src="https://img.shields.io/badge/Portfolio-dharmit.in-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/dharmit-shah2508"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://dharmit.in/resume.pdf"><img src="https://img.shields.io/badge/Resume-Download_PDF-18181B?style=for-the-badge&logo=readme&logoColor=white" alt="Resume" /></a>
-<a href="https://onixs.in"><img src="https://img.shields.io/badge/ONIX-onixs.in-18181B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ONIX" /></a>
-<a href="mailto:onix@onixs.in"><img src="https://img.shields.io/badge/Email-Business_Inquiries-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/>
 
@@ -45,7 +43,7 @@
 
 <br/>
 
-**Quick navigation:** [About](#01--about) · [Focus](#02--focus-areas) · [Stack](#03--tech-stack) · [Projects](#04--projects) · [Research](#05--research--publications) · [Experience](#06--experience--leadership) · [ONIX](#07--onix) · [Repository Index](#08--public-repository-index) · [Analytics](#09--github-analytics) · [Dashboard](#10--the-dashboard-of-becoming) · [Personal API](#11--personal-api) · [Connect](#13--lets-connect)
+**Quick navigation:** [About](#01--about) · [Focus](#02--focus-areas) · [Stack](#03--tech-stack) · [Projects](#04--projects) · [Research](#05--research--publications) · [Experience](#06--experience--leadership) · [Repository Index](#08--public-repository-index) · [Analytics](#09--github-analytics) · [Dashboard](#10--the-dashboard-of-becoming) · [Personal API](#11--personal-api) · [Connect](#13--lets-connect)
 
 ---
 
@@ -59,7 +57,6 @@ class DharmitShah:
         self.education  = "B.Tech CSE @ Symbiosis Institute of Technology, Pune"
         self.location   = "Pune, India"
         self.fellowship = "DeepCytes Cyber Labs, AI Analyst (UK, remote)"
-        self.founder_of = ["DKVerse", "SkillForge", "ONIX"]
         self.editor_in_chief = "Symbi-Sains"
 
         self.focus = [
@@ -436,7 +433,6 @@ Completed five tasks (see the PRODIGY_GA repositories): GPT-2 fine-tuning, Stabl
 <summary><b>Leadership and community</b></summary>
 <br/>
 
-- **Founder and CEO**, DKVerse
 - **Founder**, SkillForge
 - **Editor-in-Chief**, Symbi-Sains
 - **Research and Technical Team Member**, Symbiosis Quantum Club
@@ -456,28 +452,6 @@ Completed five tasks (see the PRODIGY_GA repositories): GPT-2 fine-tuning, Stabl
 </details>
 
 **Recognition:** Grand Finale, Google Student Ambassador Hackathon 2026 · 3rd Place, CodeX Ideation Summit, SIT Pune · GitHub achievements: Pull Shark, Pair Extraordinaire, Quickdraw, YOLO
-
----
-
-## `07` // ONIX
-
-<div align="center">
-
-# ONIX
-### Engineering Intelligence. Building Possibilities.
-**An independent technology studio.**
-
-<a href="https://onixs.in"><img src="https://img.shields.io/badge/EXPLORE_ONIX-onixs.in-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-
-</div>
-
-| Practice | What it covers |
-|---|---|
-| **AI and Automation** | LLM applications, agentic workflows, intelligent automation |
-| **Web and Application Development** | Full-stack products with modern frameworks |
-| **SaaS Engineering** | Multi-tenant platforms, dashboards, access control |
-| **Cybersecurity Auditing** | Application hardening and security review |
-| **Intelligent Software Solutions** | Custom systems that turn ambitious ideas into reliable products |
 
 ---
 
@@ -528,9 +502,6 @@ Completed five tasks (see the PRODIGY_GA repositories): GPT-2 fine-tuning, Stabl
 ## `09` // GitHub Analytics
 
 <div align="center">
-
-<img width="49%" src="assets/generated/stats.svg" alt="GitHub stats" />
-<img width="49%" src="assets/generated/languages.svg" alt="Most used languages" />
 
 <br/><br/>
 
@@ -588,8 +559,7 @@ Completed five tasks (see the PRODIGY_GA repositories): GPT-2 fine-tuning, Stabl
   },
   "current": {
     "fellowship": "DeepCytes Cyber Labs, AI Analyst",
-    "research": "Symbi-GPT core R&D",
-    "studio": "ONIX"
+    "research": "Symbi-GPT core R&D"
   },
   "flagship_projects": [
     "mcp-sentinel",
@@ -609,11 +579,10 @@ Completed five tasks (see the PRODIGY_GA repositories): GPT-2 fine-tuning, Stabl
     "Google Student Ambassador Hackathon 2026 - Grand Finale",
     "CodeX, SIT Pune Ideation Summit - 3rd Place (TensorSmiths)"
   ],
-  "leadership": ["DKVerse (Founder & CEO)", "SkillForge (Founder)", "Symbi-Sains (Editor-in-Chief)"],
+  "leadership": ["Symbi-Sains (Editor-in-Chief)"],
   "contact": {
     "web": "https://dharmit.in",
     "linkedin": "https://linkedin.com/in/dharmit-shah2508",
-    "email": "onix@onixs.in"
   },
   "status": "building"
 }
@@ -634,7 +603,6 @@ Have a research idea, an engineering challenge, an open-source opportunity, or a
 <div align="center">
 
 <a href="https://linkedin.com/in/dharmit-shah2508"><img src="https://img.shields.io/badge/LinkedIn-Let%27s_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:onix@onixs.in"><img src="https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://dharmit.in"><img src="https://img.shields.io/badge/Portfolio-Visit_Website-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://dharmit.in/resume.pdf"><img src="https://img.shields.io/badge/Resume-Download_PDF-18181B?style=for-the-badge&logo=readme&logoColor=white" /></a>
 
@@ -643,8 +611,6 @@ Have a research idea, an engineering challenge, an open-source opportunity, or a
 ### "Technology + Creativity can build extraordinary things."
 
 <br/>
-
-<img src="assets/footer.svg" width="100%" />
 
 </div>
 
